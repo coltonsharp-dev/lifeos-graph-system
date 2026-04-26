@@ -1,0 +1,44 @@
+{
+  "clusters": {
+    "33.743,-112.319": {
+      "cluster_id": "location-cluster-001",
+      "latitude": 33.743,
+      "longitude": -112.319,
+      "label": "Unlabeled",
+      "visits": 5,
+      "created": "2026-04-25T21:16:31",
+      "updated": "2026-04-25T22:58:11"
+    },
+    "33.743,-112.32": {
+      "cluster_id": "location-cluster-002",
+      "latitude": 33.743,
+      "longitude": -112.32,
+      "label": "Unlabeled",
+      "visits": 10,
+      "created": "2026-04-25T21:16:31",
+      "updated": "2026-04-25T22:58:11"
+    },
+    "33.784,-112.35": {
+      "cluster_id": "location-cluster-003",
+      "latitude": 33.784,
+      "longitude": -112.35,
+      "label": "Unlabeled",
+      "visits": 75,
+      "created": "2026-04-25T21:16:31",
+      "updated": "2026-04-25T22:58:11"
+    },
+    "33.753,-112.313": {
+      "cluster_id": "location-cluster-004",
+      "latitude": 33.753,
+      "longitude": -112.313,
+      "label": "Unlabeled",
+      "visits": 12,
+      "created": "2026-04-25T21:28:06",
+      "updated": "2026-04-25T22:58:11"
+    }
+  },
+  "meta": {
+    "created": "2026-04-25T21:16:31",
+    "updated": "2026-04-25T22:58:11"
+  }
+}
