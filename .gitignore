@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-mac/
+.env
+.env.*
+
+# Node / packages
+node_modules/
+
+# LifeOS private/raw/generated data
+intake/raw/
+intake/normalized/
+intake/enriched/
+intake/cache/
+cache/
+
+# Personal/generated graph outputs
+*.log
+.DS_Store
+
+# Optional: ignore exact daily telemetry markdown until you decide
+# content/captures/iphone/
+
+# Archives / zips
+*.zip
+
+# Secrets
+secrets/
+*.key
+*.pem

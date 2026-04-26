@@ -1,0 +1,47 @@
+{
+  "content_roots": [
+    "./content",
+    "./journal"
+  ],
+  "ignore_dirs": [
+    ".git",
+    "node_modules",
+    "_build",
+    "_archive",
+    "cache"
+  ],
+  "allowed_node_types": [
+    "daily",
+    "project",
+    "lesson",
+    "reference",
+    "person",
+    "system",
+    "task",
+    "artifact"
+  ],
+  "allowed_relations": [
+    "related_to",
+    "references",
+    "supports",
+    "blocks",
+    "part_of",
+    "contains",
+    "parent_of",
+    "child_of",
+    "next",
+    "previous",
+    "depends_on",
+    "generated_from",
+    "generates",
+    "assigned_to",
+    "owned_by",
+    "collaborates_with",
+    "logged_on",
+    "happened_on",
+    "planned_for",
+    "embeds"
+  ],
+  "default_relation": "related_to",
+  "embed_relation": "embeds"
+}
